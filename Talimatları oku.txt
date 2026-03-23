@@ -1,0 +1,36 @@
+Gelen maildeki dosyayı bilgisayarınıza indireceksiniz. 
+Daha sonra bilgisayarınızda bir klasör oluşturun.
+Zipli dosyayı bu klasöre çıkaracaksınız.
+Node24 diye bir dosya var. onu bilgisayarınıza kurunuz.
+Kurulum bitince klasör içindekide start_game.bat dosyasına
+çift tıklayarak oyunu açın.
+
+ 
+Diğer hediyleri de simülasyon yardımıyla değerlerini ayarlayabilrsiniz.
+Hediyeler kısmındaki kısaltmalar;
+
+hp : Topun gücü
+sz : top çapı/uygulanacak büyüme
+nuke (yetenek)  : kendi topu hariç diğer tüm topları patlatır.
+Manyetik yeteneği : tetiklendiğinde diğer toplara manyetik enerji verip diğer topların enerjisini (hp gücünü) emecek. 
+                    uygulanacağı süre 10 saniye. yeteneği kullanan toptan diğer toplara doğru oval bir bağlantı olacak
+
+Arena Fatihi, kişilerin kullandıkları hediyelerle aldıkları puanlardır. 
+Tur Lideri ; tur içinde çarpışmayla alınan puanlardır ve oyun mvpsine etkilemez.
+
+Ayarlarda MVP sekmesinden, isterseniz elle de mvp ekleyebilirsiniz. MVP haftaları da slotta mevcuttur.
+
+Ayarları simülasyonu kullanarak yaparsanız daha sağlıklı olur. Topun hızlanması, büyümesi, küçülmesi
+gibi değişkenleri simulasyon ile ayarlayabilirsiniz.
+
+Bağlantı sekmesinden oyun süresini istediğiniz gib ayarlayabilirsiniz.
+
+Oyun sekmesinden, oyun alanının çapı, topların bağlangıçta kaç hp güç ile başlayacağı, oyun alanı rengi ve 
+ne kadar hızla arenada dolaşağı değerleri ayarlayabilirsiniz.
+
+Oyuncu kartlarında eklenecek manuel güç ve kalkanı da buradan ayarlayabilirsiniz.
+
+İzleyiciler paylaşım yaparak 50 hp gücünde kalkan alır (60 sn ara ile). Paylaşıma kalan süre
+oyuncu kartında yazmaktadır. 
+Oyuncu kartına tıkladığınızda, engelleme paneli açılır ve istediğiniz oyuncuyu engelleyebilirsiniz ya da anlık silebilirsiniz.
+Engelleme, sadece o yayın için geçerlidir. Oyun kapanıp açıldıktan sonra engellemeler kalkar.
